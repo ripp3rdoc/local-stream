@@ -116,7 +116,7 @@ No app to install, no cloud, no telemetry.
 **Requirements:** [Node.js 18+](https://nodejs.org). [FFmpeg](https://ffmpeg.org) is optional but recommended.
 
 ```bash
-git clone https://github.com/<your-username>/local-stream.git
+git clone https://github.com/ripp3rdoc/local-stream.git
 cd local-stream
 npm install
 cp config.example.json config.json   # then edit paths + login
